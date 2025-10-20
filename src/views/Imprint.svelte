@@ -27,6 +27,8 @@
     Ludwig-Erhard-Straße 18 <br />
     20459 Hamburg <br /><br />
     E-Mail: <a href="mailto:contact@thomashurtig.de">contact@thomashurtig.de</a>
+    <br /><br />
+    USt-IdNr.: DE348407445
   </p>
 
   <p>
