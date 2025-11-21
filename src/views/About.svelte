@@ -98,9 +98,8 @@
 
   <h2>👾 What else?</h2>
   <p>
-    I create stock music. You can have a listen on my profile at <a
-      href="https://audiojungle.net/user/thurti">AudioJungle</a
-    >.
+    I create <s>stock</s> pop music. You can have a listen on my faircamp site
+    <a href="https://turrti.de">TURRTi</a>.
   </p>
   <hr />
   <div class="flex wrap">
@@ -121,9 +120,6 @@
         <br /><br />
         via Github
         <a href="https://github.com/thurti" title="github">github</a> <br />
-        or Twitter
-        <a href="https://twitter.com/_thurti" title="twitter">@_thurti</a>
-        <br />
         or Mastodon
         <a href="https://social.anoxinon.de/@thurti" rel="me" title="mastodon"
           >@thurti@social.anoxinon.de</a

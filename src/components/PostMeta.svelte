@@ -9,18 +9,15 @@
 
 <aside class="post-meta flow happy-border">
   <div class="post-meta__content">
-    <p>
-      Hey, my name is Thomas.
-    </p>
+    <p>Hey, my name is Thomas.</p>
     <p class="small">
-      I'm a freelance frontend web developer based in Germany. <br>
-      <TwitterLink text="" /> 
+      I'm a freelance frontend web developer based in Germany. <br />
       <MastodonLink text="" />
-      <GithubLink url="https://github.com/thurti" text="" /> <br>
+      <GithubLink url="https://github.com/thurti" text="" /> <br />
     </p>
     <p class="small">
       You can <a href="/about">Hire Me.</a>
     </p>
   </div>
-  <Tags {tags} />  
+  <Tags {tags} />
 </aside>
