@@ -1,83 +1,84 @@
-.post{
+.post {
   margin: lines(1) 0 lines(3) 0;
-  
-  & > *{
+
+  & > * {
     grid-column: center;
     align-self: center;
   }
-  
-  @include media-medium{
+
+  @include media-medium {
     margin-top: lines(2);
-  
+
     & > img,
     & > picture,
+    & > figure,
     & > video,
-    & > pre{
+    & > pre {
       grid-column: bleed;
     }
   }
 
-  @include media-max-large{
-    & > .browser:not(video){
+  @include media-max-large {
+    & > .browser:not(video) {
       margin-left: lines(0.5);
       margin-right: lines(0.5);
     }
   }
 }
 
-.post__date{
+.post__date {
   font-weight: 200;
   line-height: 1.125;
 }
 
-.post__info{
-  td{
+.post__info {
+  td {
     vertical-align: middle;
     border-color: darken($color-bg, 15);
   }
-  
-  li{
+
+  li {
     margin-left: 0;
     padding: 0;
     list-style: none;
   }
-  
-  :not(:first-child){
-    td:first-child{
+
+  :not(:first-child) {
+    td:first-child {
       font-weight: 800;
       text-align: right;
     }
   }
 
-  @include media-max-small{
+  @include media-max-small {
     border: 0;
 
     thead,
     tbody,
     tr,
-    td{
+    td {
       display: block;
       text-align: left !important;
     }
 
-    td{
-      border :0;
+    td {
+      border: 0;
     }
 
-    tr:first-child{
+    tr:first-child {
       border-top: 1px solid darken($color-bg, 15);
       padding-top: lines(0.5);
     }
-    
-    tr:not(:first-child) td:first-child{
+
+    tr:not(:first-child) td:first-child {
       padding-bottom: 0;
     }
-    
-    tr:not(:first-child) td:last-child{
+
+    tr:not(:first-child) td:last-child {
       padding-top: 0;
     }
 
-    tr:last-child td{
+    tr:last-child td {
       padding-bottom: 0;
     }
   }

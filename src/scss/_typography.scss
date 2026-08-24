@@ -6,14 +6,14 @@
   font-stretch: 75% 100%;
 }
 
-body{
+body {
   font-weight: 400;
   transition-property: background-color, color;
-  transition-duration: .3s;
+  transition-duration: 0.3s;
   transition-timing-function: cubic-bezier(0.165, 0.84, 0.44, 1);
 }
 
-article > * + *{
+article > * + * {
   margin-top: lines(1);
 }
 
@@ -21,13 +21,15 @@ article {
   :not(picture) > img,
   picture,
   video,
-  pre{
-    margin-top: lines(1.25);
+  pre {
+    // margin-top: lines(1.25);
   }
 
   h2,
-  h3{
-    margin-top: lines(2);
+  h3,
+  h4 {
+    margin-top: lines(1.75);
+    margin-bottom: lines(0.25);
   }
 }
 
@@ -53,7 +55,7 @@ h1 {
   font-size: $font-large;
   line-height: 1.25em;
 
-  @include media-medium{
+  @include media-medium {
     font-size: $font-huge;
   }
 }
@@ -61,8 +63,8 @@ h1 {
 h2 {
   font-size: $font-big;
   line-height: 1.25em;
-  
-  @include media-medium{
+
+  @include media-medium {
     font-size: $font-large;
   }
 }
@@ -70,13 +72,13 @@ h2 {
 h3 {
   font-size: $font-normal;
 
-  @include media-medium{
+  @include media-medium {
     font-size: $font-big;
   }
 }
 
 a {
-  display: inline-block;
+  // display: inline-block;
   text-underline-offset: 0.075em;
 
   &:hover {
@@ -84,7 +86,7 @@ a {
     font-weight: 600;
   }
 
-  &:focus{
+  &:focus {
     text-decoration: none;
   }
 }
@@ -99,7 +101,7 @@ a {
 
 i,
 em,
-blockquote p{
+blockquote p {
   //fake italic
   display: inline-block;
   font-style: normal;
@@ -111,7 +113,7 @@ blockquote {
   text-align: center;
   font-weight: 400;
 
-  @include media-medium{
+  @include media-medium {
     padding: 0 3em;
   }
 }
@@ -129,16 +131,16 @@ pre {
   overflow-x: auto;
 }
 
-p > code{
+p > code {
   position: relative;
   border-radius: 2px;
-  padding: lines(.125);
+  padding: lines(0.125);
   bottom: lines(0.05);
   color: $color-font-dark;
 }
 
 @include media-dark {
-  .small{
+  .small {
     font-weight: 400;
   }
 
@@ -149,11 +151,11 @@ p > code{
   }
 }
 
-hr{
+hr {
   @extend .happy-border;
   border-width: 0 0 2px 0;
 }
 
-.smaller{
+.smaller {
   font-size: $font-smaller;
 }

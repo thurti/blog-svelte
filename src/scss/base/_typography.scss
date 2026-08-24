@@ -14,23 +14,27 @@ body {
   color: var(--color-font);
   background-color: var(--color-bg);
 
-  font-feature-settings: "kern" on, "dlig" off, "liga" on, "frac" off,
+  font-feature-settings:
+    "kern" on,
+    "dlig" off,
+    "liga" on,
+    "frac" off,
     "swsh" off;
 
-  &.dark{
+  &.dark {
     font-weight: 400;
   }
 }
 
-.flow > * + *{
+.flow > * + * {
   margin-top: lines(1);
 }
 
-.flow-small > * + *{
+.flow-small > * + * {
   margin-top: lines(0.5);
 }
 
-.no-flow > * + *{
+.no-flow > * + * {
   margin-top: 0;
 }
 
@@ -72,8 +76,8 @@ a {
     }
   }
 
-  &.no-focus{
-    &:focus{
+  &.no-focus {
+    &:focus {
       outline: 0;
     }
   }
@@ -96,7 +100,11 @@ h6 {
   // line-height: 1.125;
   font-weight: 400;
   font-style: normal;
-  font-feature-settings: "swsh" off, "kern" on, "dlig" off, "liga" on,
+  font-feature-settings:
+    "swsh" off,
+    "kern" on,
+    "dlig" off,
+    "liga" on,
     "frac" off;
 }
 
@@ -122,16 +130,20 @@ strong {
 .text-center {
   text-align: center;
 
-  ul li{
+  ul li {
     text-align: left;
   }
 }
 
-.text-capitalize{
+.text-left {
+  text-align: left !important;
+}
+
+.text-capitalize {
   text-transform: capitalize;
 }
 
-.text-ellipsis{
+.text-ellipsis {
   display: inline-block;
   width: 100%;
   overflow: hidden;
@@ -147,7 +159,7 @@ strong {
   font-family: $font-heading;
 }
 
-.font-light{
+.font-light {
   font-weight: 350;
   color: var(--color-font-light);
 }
@@ -169,11 +181,11 @@ blockquote {
   font-style: italic;
 
   p:before {
-    content: "\201C";
+    // content: "\201C";
   }
 
   p:after {
-    content: "\201D";
+    // content: "\201D";
   }
 }
 
@@ -181,7 +193,7 @@ address {
   font-style: inherit;
 }
 
-*:focus-visible{
+*:focus-visible {
   outline: 2px solid var(--color-font-select-background);
 }
 
@@ -189,4 +201,3 @@ address {
   background-color: var(--color-font-select-background);
   color: var(--color-font-select);
 }
-

@@ -10,26 +10,26 @@
       */
     grid-template-columns:
       [ left-col-start
-      left-start ]
+      left-start]
       minmax(0, 1fr) //LEFT
       [ left-end
       bleed-start
-      bleed-l-start ]
+      bleed-l-start]
       minmax(auto, lines(4)) //BLEED-L
       [ bleed-l-end
       left-col-end
-      center-start ]
+      center-start]
       minmax(auto, lines(24)) //CENTER
       [ center-end
       right-col-start
-      bleed-r-start ]
+      bleed-r-start]
       minmax(auto, lines(4)) //BLEED-R
       [ bleed-r-end
       bleed-end
-      right-start ]
+      right-start]
       minmax(0, 1fr) //RIGHT
       [ right-end
-      right-col-end ];
+      right-col-end];
   }
 
   > .pull-left,
@@ -41,11 +41,22 @@
   }
 
   picture + .pull-right,
-  video + .pull-right {
+  video + .pull-right,
+  picture + .caption,
+  figcaption {
+    font-size: $font-smaller;
+
     &:before {
       font-weight: 600;
       content: "Fig.: ";
     }
+  }
+
+  figcaption {
+    margin-top: lines(0.25);
+    max-width: 65ch;
+    margin-inline: auto;
+    text-align: center;
   }
 
   @media (min-width: em($max-width)) {
@@ -99,4 +110,8 @@ footer {
       flex-wrap: nowrap;
     }
   }
+}
+
+.min-w-max {
+  min-width: max-content;
 }
