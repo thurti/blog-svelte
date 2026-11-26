@@ -110,6 +110,7 @@
         width="200"
         height="200"
         class="clip-circle"
+        style="width: 200px"
       />
     </div>
     <div>
