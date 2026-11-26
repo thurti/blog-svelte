@@ -39,8 +39,10 @@
 
   <table class="table-equal">
     <thead>
-      <th>Frontend</th>
-      <th>Backend</th>
+      <tr>
+        <th scope="col">Frontend</th>
+        <th scope="col">Backend</th>
+      </tr>
     </thead>
     <tbody>
       <tr>

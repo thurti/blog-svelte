@@ -2,8 +2,9 @@ import svelte from 'rollup-plugin-svelte';
 import commonjs from '@rollup/plugin-commonjs';
 import resolve from '@rollup/plugin-node-resolve';
 import livereload from 'rollup-plugin-livereload';
-import { terser } from 'rollup-plugin-terser';
+import terser from '@rollup/plugin-terser';
 import css from 'rollup-plugin-css-only';
+import { spawn } from 'node:child_process';
 
 const production = !process.env.ROLLUP_WATCH;
 
@@ -17,7 +18,7 @@ function serve() {
 	return {
 		writeBundle() {
 			if (server) return;
-			server = require('child_process').spawn('npm', ['run', 'start', '--', '--dev'], {
+			server = spawn('npm', ['run', 'start', '--', '--dev'], {
 				stdio: ['ignore', 'inherit', 'inherit'],
 				shell: true
 			});
@@ -34,13 +35,15 @@ export default [
     output: {
       sourcemap: true,
       format: 'iife',
+      // svelte-prism-action >= 1.1 dynamically imports prism-markup;
+      // keep everything in the single iife bundle
+      inlineDynamicImports: true,
       name: 'app',
       file: 'public/static/build/bundle.js'
     },
     plugins: [
       svelte({
         compilerOptions: {
-          hydratable: true,
           // enable run-time checks when not in production
           dev: !production
         }
@@ -78,7 +81,7 @@ export default [
   },
   //server
   {
-    input: "src/App.svelte",
+    input: "src/main_server.js",
     output: {
       sourcemap: false,
       format: "cjs",
@@ -88,8 +91,7 @@ export default [
     plugins: [
       svelte({
         compilerOptions: {
-          generate: "ssr",
-          hydratable: true,
+          generate: "server",
           dev: false
         }
       }),

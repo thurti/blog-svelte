@@ -9,7 +9,7 @@
   const title = content.title.replace("<br>", " - ");
 </script>
 
-<Meta {title} {...content.meta} />
+<Meta {title} {...(content.meta ?? {})} />
 
 <main in:fade={{ duration: 150 }}>
   <Post {...content} />

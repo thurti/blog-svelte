@@ -1,7 +1,7 @@
 <script>
   import { prism } from "svelte-prism-action";
   import { img2picture } from '../functions/img2picture';
-  import marked from "marked";
+  import { parseMarkdown } from "../functions/markdown";
   import PostDate from "./PostDate.svelte";
   import PostTitle from "./PostTitle.svelte";
   import PostMeta from "./PostMeta.svelte";
@@ -14,7 +14,7 @@
   export let github;
   export let content;
 
-  const content_parsed = img2picture(marked(content), [
+  const content_parsed = img2picture(parseMarkdown(content), [
     "(max-width:972px) 90vw",
     "972px"
   ]);

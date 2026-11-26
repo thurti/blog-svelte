@@ -23,7 +23,7 @@
     
     <Picture
       classname="gallery__image"
-      {...hero}
+      {...(hero ?? {})}
       sizes={[
         "(min-width: 1010px) 938px",
         "90vw"

@@ -1,5 +1,5 @@
 <script>
-  import marked from "marked";
+  import { parseMarkdown } from "../functions/markdown";
   import { img2picture } from '../functions/img2picture';
   import BackToTop from "./BackToTop.svelte";
   import PortfolioHero from "./PortfolioHero.svelte";
@@ -15,7 +15,7 @@
   export let content;
   export let tags;
 
-  const content_parsed = img2picture(marked(content), [
+  const content_parsed = img2picture(parseMarkdown(content), [
     "(max-width:972px) 90vw",
     "972px"
   ]);
@@ -31,10 +31,10 @@
         <PostTitle {title} />
       </hgroup>
 
-      <PortfolioInfo {...info} />
+      <PortfolioInfo {...(info ?? {})} />
     </div>
     <div class="right">
-      <PortfolioHero {...hero} />
+      <PortfolioHero {...(hero ?? {})} />
     </div>
   </div>
 

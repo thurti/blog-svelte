@@ -10,7 +10,7 @@
                              .replace(/<[^>]*>/g, '');
 </script>
 
-<Meta {title} {...content.meta} />
+<Meta {title} {...(content.meta ?? {})} />
 
 <main in:fade={{duration: 150}}>
   <Portfolio {...content} />
